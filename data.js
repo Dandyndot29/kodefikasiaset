@@ -37,7 +37,7 @@ const DB = {
         "15": "POMPA DOSING", "16": "MEJA", "17": "KURSI", "18": "LEMARI", "19": "TV",
         "20": "KOMPUTER", "21": "PRINTER", "22": "UPS", "23": "KULKAS", "24": "SOUND SYSTEM",
         "25": "PERANTI DAPUR", "26": "CCTV", "27": "AC", "28": "KIPAS ANGIN", "29": "MESIN SEMPROT INDUSTRI",
-        "30": "KATROL", "31" : "PERKAKAS"
+        "30": "KATROL", "31" : "PERKAKAS", "32" : "HP"
     },
     sub_sub_kelompok: {
         "01": "TANAH", "02": "HAK ATAS TANAH", "03": "TANGKI", "04": "MOBIL STATION", "05": "RODA EMPAT",
@@ -60,7 +60,7 @@ const DB = {
         "70": "AC STANDING", "71": "KIPAS ANGIN GANTUNG", "72": "KIPAS ANGIN STANDING",
         "73": "DISPENSER", "74": "CPU", "75": "SWITCH POE 8 PORT UNMANAGEABLE", "76": "MESIN SEMPROT INDUSTRI",
         "77": "KATROL", "78":"TANG AMPERE", "79":"GERINDA", "80":"LAMPU KERJA PORTABLE",
-        "81": "MESIN POTONG RUMPUT", "82":"ULTRASONIC FLOW METER", "83":"VAKUUM CLEANER", "84":"SENAI MANUAL"
+        "81": "MESIN POTONG RUMPUT", "82":"ULTRASONIC FLOW METER", "83":"VAKUUM CLEANER", "84":"SENAI MANUAL", "85":"HP"
     },
 
     // --- MAPPING LOGIKA FILTER ---
@@ -84,7 +84,7 @@ const DB = {
         "04": ["05", "06", "07", "08", "09", "10", "11", "12", "30", "31"],        // Biru (Alat Kerja)
         "05": ["13", "14", "15", "29"],                                  // Hijau Muda (Pompa)
         "06": ["16", "17", "18"],                                                   // Cyan (Meubel)
-        "07": ["19", "20", "21", "22", "23", "24", "25", "26", "27", "28"]          // Merah (Elektronik)
+        "07": ["19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "32"]          // Merah (Elektronik)
     },
 
     // 3. Filter Sub-Sub Kelompok Berdasarkan Sub Kelompok
@@ -119,6 +119,7 @@ const DB = {
         "28": ["71", "72"],                                             // Kipas Angin
         "29": ["76"],                                                   // MESIN SEMPROT INDUSTRI
         "30": ["77"],                                                    // KATROL
-        "31": ["78", "79", "80","81", "82", "83"]
+        "31": ["78", "79", "80","81", "82", "83"]                        // PERKAKAS
+        "32": ["85"]                                                    // HP
     }
 };
